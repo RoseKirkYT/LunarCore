@@ -1,4 +1,4 @@
-# Terms of Service — Hexacore & Discord Integration
+# Terms of Service — LunarCore & Discord Integration
 **Last Updated:** November 29, 2026
 
 ## 1. Acceptance of Terms
