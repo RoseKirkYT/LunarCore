@@ -37,4 +37,4 @@ To the maximum extent permitted by applicable law, **Vrak** shall not be liable 
 ## 9. Contact Information
 For questions, bug reports, licensing inquiries, or support regarding these Terms, please contact **Vrak**:
 * **Email:** [teamvrak0@gmail.com]
-* **Official Community / Repository:** [https://discord.gg/KuZm294KT, https://github.com/RoseKirkYT, https://www.curseforge.com/members/rosekirkyt]
+* **Official Community / Repository:** [https://discord.gg/Mb6BjcmbS3, https://github.com/RoseKirkYT, https://www.curseforge.com/members/rosekirkyt]
